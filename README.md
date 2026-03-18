@@ -7,7 +7,7 @@ This repository contains the official implementation of **FailureMem**, a Multim
 
 While existing Large Language Model (LLM) repair systems struggle with rigid workflows, diluted visual attention, and repeating past mistakes, FailureMem introduces a novel approach that actively learns from historical failures to guide both fault localization and patch generation.
 
-![FailureMem Overview](assets/main_figure_v3.png)
+![FailureMem Overview](assets/main_figure.png)
 *Figure: Overview of the FailureMem framework, featuring the hybrid workflow-agent architecture, active perception tools, and the hierarchical Failure Memory Bank.*
 
 ## Key Features
